@@ -40,7 +40,7 @@ public class PodRacer {
             try {
                 pod.join();
             } catch (InterruptedException e) {
-                System.out.println("Warten auf Pod " + pod + " wurde unterbrochen.");
+                System.out.println("Warten auf Pod" + pod + " wurde unterbrochen.");
             }
         }
 
